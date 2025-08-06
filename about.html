@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | About</title>
+    <link rel="icon" type="image/x-icon" href="./assets/images/fav-icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+    <header class="header inner-header">
+        <div class="top-part">
+            <div class="container">
+                <div class="top-part-wrap">
+                    <p><i class="fa-solid fa-location-dot"></i> <span>Store Location: Lincoln- 344, Illinois, Chicago,
+                            USA</span></p>
+                    <div class="language-signin">
+                        <ul>
+                            <li class="dropdown-wrap">
+                                <a href="javascript:void(0)">Eng <i class="fa-solid fa-chevron-down"></i></a>
+                                <div class="dropdown-content">
+                                    <a href="#">Bng</a>
+                                    <a href="#">Hnd</a>
+                                    <a href="#">Frnc</a>
+                                </div>
+                            </li>
+                            <li class="dropdown-wrap">
+                                <a href="javascript:void(0)">USD <i class="fa-solid fa-chevron-down"></i></a>
+                                <div class="dropdown-content">
+                                    <a href="#">INR</a>
+                                    <a href="#">BIT</a>
+                                    <a href="#">SSD</a>
+                                </div>
+                            </li>
+                            <li><a class="singIn-btn" href="#">Sign In /</a> <a class="singIn-btn" href="#">Sign Up</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="middle-part">
+            <div class="container">
+                <div class="middle-part-wrap">
+                    <div class="logo">
+                        <a href="index.html"><img src="assets/images/Logo.svg"></a>
+                    </div>
+                    <div class="search-bar">
+                        <input type="search" name="search" placeholder="Search">
+                        <input type="submit" value="Search">
+                    </div>
+                    <div class="mobile-search">
+                        <form>
+                            <input type="search" placeholder="Search">
+                            <button><span><i class="fa-solid fa-magnifying-glass"></i></span></button>
+                        </form>
+                    </div>
+                    <div class="like-cart">
+                        <a href="wishlist.html"><img src="assets/images/like-icon.svg"></a>
+                        <div class="cart-wrapper">
+                            <a href="javascript:void(0)"><img src="assets/images/cart-icon.svg"> <span>2</span></a>
+                            <div class="cart-price">
+                                <p>Shopping cart:</p>
+                                <h5>$57.00</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="main-nav-wrap">
+                    <div class="mobile-logo">
+                        <a class="default-logo" href="index.html"><img src="assets/images/Logo.svg" alt="logo"></a>
+                        <a class="sticky-logo" href="index.html"><img src="assets/images/logo-white.svg" alt="logo"></a>
+                    </div>
+                    <ul class="menu-bar">
+                        <div class="menu-inner-logo">
+                            <a href="index.html"><img src="assets/images/logo-white.svg" alt="logo"></a>
+                        </div>
+                        <li class="menu-link">
+                            <span>Home <i class="fa-solid fa-chevron-down"></i></span>
+                            <ul class="dropdown__menu">
+                                <li><a href="#">Home 2</a></li>
+                                <li><a href="#">Home 3</a></li>
+                                <li><a href="#">Home 4</a></li>
+                                <li><a href="#">Home 5</a></li>
+                            </ul>
+                        </li>
+                        <li class="menu-link">
+                            <span>Shop <i class="fa-solid fa-chevron-down"></i></span>
+                            <ul class="dropdown__menu">
+                                <li><a href="shop.html">Shop 1</a></li>
+                                <li><a href="#">Shop 3</a></li>
+                                <li><a href="#">Shop 4</a></li>
+                                <li><a href="#">Shop 5</a></li>
+                            </ul>
+                        </li>
+                        <li class="menu-link">
+                            <span>Pages <i class="fa-solid fa-chevron-down"></i></span>
+                            <ul class="dropdown__menu">
+                                <li><a href="#">Pages 2</a></li>
+                                <li><a href="#">Pages 3</a></li>
+                                <li><a href="#">Pages 4</a></li>
+                                <li><a href="#">Pages 5</a></li>
+                            </ul>
+                        </li>
+                        <li class="menu-link">
+                            <span>Blog <i class="fa-solid fa-chevron-down"></i></span>
+                            <ul class="dropdown__menu">
+                                <li><a href="#">Blog 2</a></li>
+                                <li><a href="#">Blog 3</a></li>
+                                <li><a href="#">Blog 4</a></li>
+                                <li><a href="#">Blog 5</a></li>
+                            </ul>
+                        </li>
+                        <li class="menu-link"><a href="#">About Us</a></li>
+                        <li class="menu-link"><a href="#">Contact Us</a></li>
+                    </ul>
+                    <div class="right-area">
+                        <div class="call-wrap">
+                            <a href="tel:(219) 555-0114"><img src="assets/images/call-icon.svg"> <span>(219)
+                                    555-0114</span></a>
+                        </div>
+                        <div class="toggle-btn">
+                            <svg class="svgburg" width="40px" height="35px" viewBox="0 0 45 43" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+
+                                <path class="path1"
+                                    d="M1.5 7L27.5 33C27.5 33 30.5 36 36.5 40.5C42.5 45 48 33.5 41.5 33C35 32.5 2 33 2 33"
+                                    stroke="black" stroke-width="2" />
+
+                                <path class="path2"
+                                    d="M2 33L28 7C28 7 33.5 1 37 1C40.5 1 43 6.20692 40 7C37 7.79308 1 7 1 7"
+                                    stroke="black" stroke-width="2" />
+
+                                <path class="mline" d="M1.5 20H28.5" stroke="black" stroke-width="2" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="overlay"></div>
+
+    <section class="inner-banner">
+        <div class="container">
+            <div class="inner-banner-content">
+                <div class="page-location">
+                    <img src="assets/images/home-1-icon.png" alt="">
+                    <span><img src="assets/images/page-location-arrow.png" alt=""></span>
+                    <p class="active">About</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="half-image-text-area">
+        <div class="container">
+            <div class="row half-image-text-wrap">
+                <div class="col-12 col-md-12 col-lg-5 half-text-col">
+                    <h2>100% Trusted Organic Food Store</h2>
+                    <p>Morbi porttitor ligula in nunc varius sagittis. Proin dui nisi, laoreet ut tempor ac, cursus
+                        vitae eros. Cras quis ultricies elit. Proin ac lectus arcu. Maecenas aliquet vel tellus at
+                        accumsan. Donec a eros non massa vulputate ornare. Vivamus ornare commodo ante, at commodo felis
+                        congue vitae.
+                    </p>
+                </div>
+                <div class="col-12 col-md-12 col-lg-7 half-image-col">
+                    <img src="assets/images/half-image-img.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="orginic-food-area">
+        <img src="assets/images/organic-food-area-bg.png" alt="" class="bg-image">
+        <div class="container">
+            <div class="row orginic-food-wrap">
+                <div class="col-12 col-md-12 col-lg-6">
+                    <img src="assets/images/organic-food-left-img.png" alt="">
+                </div>
+                <div class="col-12 col-md-12 col-lg-6 right-food-text">
+                    <h2>100% Trusted <span>Organic Food Store</span></h2>
+                    <p>Pellentesque a ante vulputate leo porttitor luctus sed eget eros. Nulla et rhoncus neque. Duis
+                        non diam eget est luctus tincidunt a a mi. Nulla eu eros consequat tortor tincidunt feugiat.
+                    </p>
+                    <div class="row">
+                        <div class="col-12 col-md-6">
+                            <div class="food-detail-wrap">
+                                <div class="item-icon"><img src="assets/images/organic-food-icon-1.png" alt=""></div>
+                                <div class="food-detail">
+                                    <h6>100% Organic food</h6>
+                                    <p>100% healthy & Fresh food.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="food-detail-wrap">
+                                <div class="item-icon"><img src="assets/images/organic-food-icon-2.png" alt=""></div>
+                                <div class="food-detail">
+                                    <h6>Great Support 24/7</h6>
+                                    <p>Instant access to Contact.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="food-detail-wrap">
+                                <div class="item-icon"><img src="assets/images/organic-food-icon-3.png" alt=""></div>
+                                <div class="food-detail">
+                                    <h6>Customer Feedback</h6>
+                                    <p>Our happy customer</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="food-detail-wrap">
+                                <div class="item-icon"><img src="assets/images/organic-food-icon-4.png" alt=""></div>
+                                <div class="food-detail">
+                                    <h6>100% Sucure Payment</h6>
+                                    <p>We ensure your money is save</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="food-detail-wrap">
+                                <div class="item-icon"><img src="assets/images/organic-food-icon-5.png" alt=""></div>
+                                <div class="food-detail">
+                                    <h6>Free Shipping</h6>
+                                    <p>Free shipping with discount</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="food-detail-wrap">
+                                <div class="item-icon"><img src="assets/images/organic-food-icon-6.png" alt=""></div>
+                                <div class="food-detail">
+                                    <h6>100% Organic Food</h6>
+                                    <p>100% healthy & Fresh food.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="delivered-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-12 col-lg-5 delivery-detail">
+                    <h2>We Delivered, You Enjoy Your Order.</h2>
+                    <p>Ut suscipit egestas suscipit. Sed posuere pellentesque nunc, ultrices consectetur velit dapibus
+                        eu. Mauris sollicitudin dignissim diam, ac mattis eros accumsan rhoncus. Curabitur auctor
+                        bibendum nunc eget elementum.
+                    </p>
+                    <ul>
+                        <li><span><i class="fa-solid fa-check"></i></span> Sed in metus pellentesque.</li>
+                        <li><span><i class="fa-solid fa-check"></i></span> Fusce et ex commodo, aliquam nulla efficitur,
+                            tempus lorem.</li>
+                        <li><span><i class="fa-solid fa-check"></i></span> Maecenas ut nunc fringilla erat varius.</li>
+                    </ul>
+                    <a class="btn-primary" href="#">Shop Now <img src="assets/images/btn-primary-arrow.svg" alt=""></a>
+                </div>
+                <div class="col-12 col-md-12 col-lg-7 delivery-boy-img">
+                    <img src="assets/images/delivered-man-img.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="our-team">
+        <div class="container">
+            <div class="our-team-title">
+                <h2>Our Awesome Team</h2>
+                <p>Pellentesque a ante vulputate leo porttitor luctus sed eget eros. Nulla et rhoncus neque. Duis non
+                    diam eget est luctus tincidunt a a mi.
+                </p>
+            </div>
+            <div class="js-team-slider">
+                <div class="team-slider-col">
+                    <div class="team-slider-item">
+                        <div class="team-member-img">
+                            <img src="assets/images/team-member-img-1.jpg" alt="">
+                            <ul>
+                                <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-pinterest-p"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            </ul>
+                        </div>
+                        <div class="team-member-detail">
+                            <span>Jenny Wilson</span>
+                            <p>Ceo & Founder</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-slider-col">
+                    <div class="team-slider-item">
+                        <div class="team-member-img">
+                            <img src="assets/images/team-member-img-2.jpg" alt="">
+                            <ul>
+                                <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-pinterest-p"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            </ul>
+                        </div>
+                        <div class="team-member-detail">
+                            <span>Jane Cooper</span>
+                            <p>Worker</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-slider-col">
+                    <div class="team-slider-item">
+                        <div class="team-member-img">
+                            <img src="assets/images/team-member-img-3.jpg" alt="">
+                            <ul>
+                                <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-pinterest-p"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            </ul>
+                        </div>
+                        <div class="team-member-detail">
+                            <span>Cody Fisher</span>
+                            <p>Security Guard</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-slider-col">
+                    <div class="team-slider-item">
+                        <div class="team-member-img">
+                            <img src="assets/images/team-member-img-4.jpg" alt="">
+                            <ul>
+                                <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-pinterest-p"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            </ul>
+                        </div>
+                        <div class="team-member-detail">
+                            <span>Robert Fox</span>
+                            <p>Senior Farmer Manager</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-slider-col">
+                    <div class="team-slider-item">
+                        <div class="team-member-img">
+                            <img src="assets/images/team-member-img-2.jpg" alt="">
+                            <ul>
+                                <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-pinterest-p"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            </ul>
+                        </div>
+                        <div class="team-member-detail">
+                            <span>Jane Cooper</span>
+                            <p>Worker</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials about-page">
+        <div class="container">
+            <div class="testimonials-title">
+                <h2>Client Testimonials</h2>
+            </div>
+            <div class="js-testimonials-slider">
+                <div class="testi-slider-item">
+                    <div class="testimonials-item">
+                        <img src="assets/images/quite-icon.png" class="queit-icon">
+                        <p>Pellentesque eu nibh eget mauris congue mattis mattis nec tellus. Phasellus imperdiet elit eu
+                            magna dictum, bibendum cursus velit sodales. Donec sed neque eget
+                        </p>
+                        <div class="client-detail-wrap">
+                            <div class="client-detl">
+                                <div class="client-img">
+                                    <img src="assets/images/testimonials-client-image-1.png" alt="">
+                                </div>
+                                <div class="client-name">
+                                    <h5>Robert Fox</h5>
+                                    <p>Customer</p>
+                                </div>
+                            </div>
+                            <div class="reviews-star">
+                                <img src="assets/images/rating-5-star.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-slider-item">
+                    <div class="testimonials-item">
+                        <img src="assets/images/quite-icon.png" class="queit-icon">
+                        <p>Pellentesque eu nibh eget mauris congue mattis mattis nec tellus. Phasellus imperdiet elit eu
+                            magna dictum, bibendum cursus velit sodales. Donec sed neque eget
+                        </p>
+                        <div class="client-detail-wrap">
+                            <div class="client-detl">
+                                <div class="client-img">
+                                    <img src="assets/images/testimonials-client-image-2.png" alt="">
+                                </div>
+                                <div class="client-name">
+                                    <h5>Dianne Russell</h5>
+                                    <p>Customer</p>
+                                </div>
+                            </div>
+                            <div class="reviews-star">
+                                <img src="assets/images/rating-5-star.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-slider-item">
+                    <div class="testimonials-item">
+                        <img src="assets/images/quite-icon.png" class="queit-icon">
+                        <p>Pellentesque eu nibh eget mauris congue mattis mattis nec tellus. Phasellus imperdiet elit eu
+                            magna dictum, bibendum cursus velit sodales. Donec sed neque eget
+                        </p>
+                        <div class="client-detail-wrap">
+                            <div class="client-detl">
+                                <div class="client-img">
+                                    <img src="assets/images/testimonials-client-image-3.png" alt="">
+                                </div>
+                                <div class="client-name">
+                                    <h5>Eleanor Pena</h5>
+                                    <p>Customer</p>
+                                </div>
+                            </div>
+                            <div class="reviews-star">
+                                <img src="assets/images/rating-5-star.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-slider-item">
+                    <div class="testimonials-item">
+                        <img src="assets/images/quite-icon.png" class="queit-icon">
+                        <p>Pellentesque eu nibh eget mauris congue mattis mattis nec tellus. Phasellus imperdiet elit eu
+                            magna dictum, bibendum cursus velit sodales. Donec sed neque eget
+                        </p>
+                        <div class="client-detail-wrap">
+                            <div class="client-detl">
+                                <div class="client-img">
+                                    <img src="assets/images/testimonials-client-image-1.png" alt="">
+                                </div>
+                                <div class="client-name">
+                                    <h5>Robert Fox</h5>
+                                    <p>Customer</p>
+                                </div>
+                            </div>
+                            <div class="reviews-star">
+                                <img src="assets/images/rating-5-star.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="company-logo about-company-logo">
+        <div class="container">
+            <div class="row company-logo-wrap">
+                <div class="col-12 col-md-4 col-lg-2 company-logo-inner about-page">
+                    <div class="company-logo-box">
+                        <img src="assets/images/company-logo-1.png">
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2 company-logo-inner about-page">
+                    <div class="company-logo-box">
+                        <img src="assets/images/company-logo-2.png">
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2 company-logo-inner about-page">
+                    <div class="company-logo-box">
+                        <img src="assets/images/company-logo-3.png">
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2 company-logo-inner about-page">
+                    <div class="company-logo-box">
+                        <img src="assets/images/company-logo-4.png">
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2 company-logo-inner about-page">
+                    <div class="company-logo-box">
+                        <img src="assets/images/company-logo-5.png">
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2 company-logo-inner about-page">
+                    <div class="company-logo-box">
+                        <img src="assets/images/company-logo-6.png">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-area about-page-newsletter">
+        <div class="container">
+            <div class="row newsletter-wrap">
+                <div class="col-12 col-md-12 col-lg-5">
+                    <div class="news-title">
+                        <h3>Subcribe our Newsletter</h3>
+                        <p>Pellentesque eu nibh eget mauris congue mattis mattis nec tellus. Phasellus imperdiet elit eu
+                            magna.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-8 col-lg-5">
+                    <div class="newsletter-form">
+                        <form>
+                            <input type="email" name="email" placeholder="Your email address">
+                            <input type="submit" name="submit-btn" value="Subscribe">
+                        </form>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <ul class="social-media-link">
+                        <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-pinterest-p"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <img src="assets/images/footer-bg.png" alt="" class="footer-bg">
+        <div class="container">
+            <div class="row footer-wrap">
+                <div class="col-12 col-md-12 col-lg-4">
+                    <div class="footer-logo-detail">
+                        <div class="footer-logo">
+                            <a href="#"><img src="assets/images/logo-white.svg" alt="footer-logo"></a>
+                        </div>
+                        <p>Morbi cursus porttitor enim lobortis molestie. Duis gravida turpis dui, eget bibendum magna
+                            congue nec.</p>
+                        <div class="cont-wrap">
+                            <a href="tel:(219) 555-0114">(219) 555-0114</a>
+                            <span>or</span>
+                            <a href="mailto:Proxy@gmail.com">Proxy@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="footer-links">
+                        <h4>My Account</h4>
+                        <ul>
+                            <li><a href="#">My Account</a></li>
+                            <li><a href="#">Order History</a></li>
+                            <li><a href="#">Shoping Cart</a></li>
+                            <li><a href="#">Wishlist</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="footer-links">
+                        <h4>Helps</h4>
+                        <ul>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">Faqs</a></li>
+                            <li><a href="#">Terms & Condition</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="footer-links">
+                        <h4>Proxy</h4>
+                        <ul>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Shop</a></li>
+                            <li><a href="#">Product</a></li>
+                            <li><a href="#">Track Order</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="footer-links">
+                        <h4>Categories</h4>
+                        <ul>
+                            <li><a href="#">Fruit & Vegetables</a></li>
+                            <li><a href="#">Meat & Fish</a></li>
+                            <li><a href="#">Bread & Bakery</a></li>
+                            <li><a href="#">Beauty & Health</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright-area">
+                <div class="row copyright-wrap">
+                    <div class="col-12 col-md-6">
+                        <div class="copyright-text">
+                            <p>Ecobazar eCommerce © 2021. All Rights Reserved</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="payment-logo">
+                            <img src="assets/images/payment-method.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ========== Shoping Cart Sidebar ========== -->
+    <div class="shoping-cart">
+        <div class="shoping-cart-wrap">
+            <div class="product-cart-detail">
+                <div class="title-box">
+                    <h5>Shopping Card (2)</h5>
+                    <button class="close-cart"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div class="product-img-name">
+                    <div class="product-cart-img">
+                        <img src="assets/images/product-cart-img-1.jpg" alt="">
+                    </div>
+                    <div class="product-name-detl">
+                        <p>Fresh Indian Orange</p>
+                        <span>1 kg x <strong>12.00</strong></span>
+                    </div>
+                    <button class="remove-item"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div class="product-img-name">
+                    <div class="product-cart-img">
+                        <img src="assets/images/product-cart-img-2.jpg" alt="">
+                    </div>
+                    <div class="product-name-detl">
+                        <p>Green Apple</p>
+                        <span>1 kg x <strong>14.00</strong></span>
+                    </div>
+                    <button class="remove-item"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+            </div>
+            <div class="chechout-area">
+                <div class="total-price">
+                    <p>2 Product</p>
+                    <h4>$26.00</h4>
+                </div>
+                <div class="chechout-btn">
+                    <button>Checkout</button>
+                    <button>Go To Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== Sign-In Sign-Up Popup ========== -->
+    <div class="signIn-popup">
+        <div class="signIn-popup-wrap">
+            <h5>Sign In</h5>
+            <button id="close-popup"><i class="fa-regular fa-circle-xmark"></i></button>
+            <form>
+                <div class="form-wrapper">
+                    <div class="email-box">
+                        <input type="email">
+                        <label>Email *</label>
+                    </div>
+                    <div class="password-box">
+                        <input id="password-field" type="password" name="password" placeholder="Password">
+                        <span toggle="#password-field" class="fa-regular fa-eye toggle-password"></span>
+                    </div>
+                    <div class="forgot-password">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember">
+                            <label for="remember"></label>
+                            <p>Remember me</p>
+                        </div>
+                        <div class="pass-forgot"><a href="#">Forget Password</a></div>
+                    </div>
+                    <div class="submit-field">
+                        <input type="submit" value="Login">
+                    </div>
+                    <div class="register">Don’t have account? <a href="#">Register</a></div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- ========== Sign-In Sign-Up Popup ========== -->
+
+    <!-- ======== Page Loader ======== -->
+    <div class="loading-screen">
+        <div class="bg-text"><img src="assets/images/logo-plant.png"> Ecobazar</div>
+        <div class="loader">
+            <div class="loader-1 bar"></div>
+            <div class="loader-2 bar"></div>
+        </div>
+    
+        <div class="counter">
+            <div class="counter-1 digit">
+                <div class="num">0</div>
+                <div class="num num1offset1">1</div>
+            </div>
+            <div class="counter-2 digit">
+                <div class="num">0</div>
+                <div class="num num1offset2">1</div>
+                <div class="num">2</div>
+                <div class="num">3</div>
+                <div class="num">4</div>
+                <div class="num">5</div>
+                <div class="num">6</div>
+                <div class="num">7</div>
+                <div class="num">8</div>
+                <div class="num">9</div>
+                <div class="num">0</div>
+    
+            </div>
+            <div class="counter-3 digit">
+                <!-- <div class="num">0</div>
+                <div class="num">1</div>
+                <div class="num">2</div>
+                <div class="num">3</div>
+                <div class="num">4</div>
+                <div class="num">5</div>
+                <div class="num">6</div>
+                <div class="num">7</div>
+                <div class="num">8</div>
+                <div class="num">9</div> -->
+    </div>
+    </div>
+    </div>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js'></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/custom.js"></script>
+
+
+    <!-- ======== JS For Smooth Scroll ======== -->
+    <script>
+        const lenis = new Lenis()
+
+        lenis.on('scroll', (e) => {
+            console.log(e)
+        })
+
+        function raf(time) {
+            lenis.raf(time)
+            requestAnimationFrame(raf)
+        }
+
+        requestAnimationFrame(raf)
+    </script>
+
+</body>
+
+</html>
